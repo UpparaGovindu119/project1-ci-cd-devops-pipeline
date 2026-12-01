@@ -6,7 +6,7 @@ Earlier I used to do everything manually. So I wanted to see how real teams do i
 
 ---
 
-## What I used in this project
+## What I used
 
 Java, Spring Boot, Maven
 Git, GitHub
@@ -31,19 +31,14 @@ Ansible
 
 ---
 
-## Before and after
+## Before and after - Time and Cost
 
 Before, I used to deploy manually. It took 45 minutes to 1 hour for one deployment. If I did one small mistake, I had to do it again from start.
 
 After this pipeline, deployment takes around 10 minutes. Everything happens in one go. And if something breaks, I can bring back the old image in 2 to 3 minutes.
 
----
-
-## Did it save time and cost?
-
-This is a small project on EC2, so I can't say an exact cost number.
-
-But my time got saved, mistakes reduced, and I didn't have to do the same work again and again. So overall it became cheaper and faster than manual work.
+Time saved: 45 minutes to 10 minutes for every deployment.
+Cost saved: This is a small project, so I can't say an exact cost number. But my time got saved, mistakes reduced, and I didn't have to do the same work again and again. So overall effort and cost became less than manual work.
 
 ---
 
