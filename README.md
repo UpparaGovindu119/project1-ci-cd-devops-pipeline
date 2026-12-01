@@ -1,27 +1,68 @@
-# CI/CD Pipeline Project
+# CI/CD Pipeline for Java Spring Boot App
 
-This project automates the CI/CD pipeline and deployment for a Java Spring Boot application using GitHub Actions, Jenkins, Docker, SonarQube, Trivy, Ansible, and AWS.
+I made this project to automate deployment for a Java Spring Boot app. From code push to live on 【entity-AWS¦canonical_name=AWS】 - everything happens on its own.
 
-## Tech Stack
-- Git & GitHub
-- GitHub Actions
-- Jenkins
-- Maven
-- SonarQube
-- Trivy
-- Docker & Docker Hub
-- Ansible
-- AWS (EC2)
+Earlier I used to do everything manually. So I wanted to see how real teams do it.
 
-## Pipeline and Deployment Stages
-1. Checkout: Pulls the code from the GitHub repository.
-2. Build & Test: Compiles the Java application and runs tests using Maven.
-3. Code Quality Scan: Checks the code quality and bugs using SonarQube.
-4. Security Scan: Scans the workspace for security vulnerabilities using Trivy.
-5. Docker Build & Push: Builds the Docker image and pushes it to Docker Hub.
-6. Deployment: 
-   - Deploys to AWS EC2 directly using GitHub Actions (configured with EC2 IP, .pem key, and username).
-   - Also automates deployment to AWS using Ansible integrated within the Jenkins pipeline.
+---
 
-## Author
-Govindu Uppara
+## What I used in this project
+
+Java, Spring Boot, Maven
+Git, GitHub
+GitHub Actions, Jenkins
+SonarQube, Trivy
+Docker, Docker Hub
+Ansible
+【entity-AWS¦canonical_name=AWS】 EC2
+
+---
+
+## What happens in this pipeline
+
+1. First, code comes from GitHub
+2. Then Maven builds the app and runs tests
+3. Then SonarQube checks if there is any bad code or bugs
+4. Then Trivy checks for security problems
+5. Then Docker image is made and pushed to Docker Hub
+6. At last, it goes to 【entity-AWS¦canonical_name=AWS】 EC2 automatically
+   - One way is with GitHub Actions
+   - Another way is with Jenkins + Ansible
+
+---
+
+## Before and after
+
+Before, I used to deploy manually. It took 45 minutes to 1 hour for one deployment. If I did one small mistake, I had to do it again from start.
+
+After this pipeline, deployment takes around 10 minutes. Everything happens in one go. And if something breaks, I can bring back the old image in 2 to 3 minutes.
+
+---
+
+## Did it save time and cost?
+
+This is a small project on EC2, so I can't say an exact cost number.
+
+But my time got saved, mistakes reduced, and I didn't have to do the same work again and again. So overall it became cheaper and faster than manual work.
+
+---
+
+## What I learnt
+
+- How CI/CD actually works in real life
+- How to use Jenkins and GitHub Actions
+- How to add SonarQube and Trivy in a pipeline
+- How to Dockerize a Java app
+- How to deploy to EC2 with Ansible
+- How to rollback when something fails
+
+---
+
+## About me
+
+I am Govindu Uppara from Hyderabad.
+I am looking for a DevOps Intern / Junior DevOps role.
+I can join immediately.
+
+LinkedIn: linkedin.com/in/govindu-uppara-771a5822a
+GitHub: github.com/UpparaGovindu119
